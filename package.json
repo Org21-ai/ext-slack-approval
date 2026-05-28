@@ -19,5 +19,12 @@
     "@types/node": "^18.8.4",
     "@vercel/ncc": "^0.38.0",
     "typescript": "^4.8.4"
+  },
+  "overrides": {
+    "form-data": "^4.0.5",
+    "axios": "^1.16.1",
+    "jws": "^3.2.3",
+    "path-to-regexp": "^8.4.2",
+    "undici": "^6.26.0"
   }
 }
